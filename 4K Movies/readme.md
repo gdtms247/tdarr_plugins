@@ -77,4 +77,4 @@ After 4K audio standardization is complete, the file enters the Shared Processin
 
 See **../Shared/README.md** for the complete shared processing workflow.
 
-Following Shared Processing, the completed file is routed to the appropriate Radarr instance by **FUNCTION_Radarr_Router.js** based on its original library location.
+Following Shared Processing, the completed file notification is routed to the appropriate Radarr instance.
